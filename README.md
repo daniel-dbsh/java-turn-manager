@@ -1,112 +1,83 @@
-\# Java Turn Manager
+# Java Turn Manager
 
-
-
-Console application to manage work shifts using \*\*Java and MySQL (JDBC)\*\*.
-
-
+Console application to manage work shifts using **Java and MySQL (JDBC)**.
 
 This project demonstrates basic backend concepts such as database connection, DAO pattern and console interaction.
 
+---
 
+## Features
 
-\## Features
+* Add work shifts
+* Prevent overlapping shifts
+* Check if a person is busy at a specific hour
+* Delete shifts
+* Store data in a MySQL database
 
+---
 
+## Technologies
 
-\* Add work shifts
+* Java
+* JDBC
+* MySQL
+* DAO Pattern
+* Git
 
-\* Prevent overlapping shifts
+---
 
-\* Check if a person is busy at a specific hour
-
-\* Delete shifts
-
-\* Store data in MySQL database
-
-
-
-\## Technologies
-
-
-
-\* Java
-
-\* JDBC
-
-\* MySQL
-
-\* DAO Pattern
-
-
-
-\## Project Structure
-
-
+## Project Structure
 
 ```
-
 src
-
 ├── Main.java
-
 ├── Turno.java
-
 ├── GestorTurnos.java
-
 ├── TurnoDAO.java
-
 └── DatabaseConnection.java
-
 ```
 
+---
 
+## Database
 
-\## Database
-
-
-
-The application uses a MySQL database called \*\*turnos\_db\*\*.
-
-
+The application uses a MySQL database called **turnos_db**.
 
 Example schema:
 
-
-
 ```sql
+CREATE DATABASE turnos_db;
 
-CREATE DATABASE turnos\_db;
-
-
-
-USE turnos\_db;
-
-
+USE turnos_db;
 
 CREATE TABLE turnos (
-
-&#x20;   id INT AUTO\_INCREMENT PRIMARY KEY,
-
-&#x20;   persona VARCHAR(100),
-
-&#x20;   hora\_inicio INT,
-
-&#x20;   hora\_fin INT
-
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    persona VARCHAR(100),
+    hora_inicio INT,
+    hora_fin INT
 );
-
 ```
 
+---
 
+## How to Run
 
-\## Author
+1. Create the database using the provided `database.sql` file.
+2. Configure your MySQL credentials in:
 
+```
+DatabaseConnection.java
+```
 
+3. Run the application from:
+
+```
+Main.java
+```
+
+---
+
+## Author
 
 Daniel Salazar
-
-Aspiring backend developer focused on \*\*Java and Spring Boot\*\*.
-
-
-
+Aspiring backend developer focused on **Java and Spring Boot**.
